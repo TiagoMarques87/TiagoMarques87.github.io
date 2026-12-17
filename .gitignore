@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# VitePress generated files
+docs/.vitepress/cache/
+docs/.vitepress/temp/
+docs/.vitepress/dist/
+
+# Build output
+dist/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/

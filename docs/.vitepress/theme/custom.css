@@ -1,0 +1,239 @@
+
+/*
+ * VitePress Custom Theme
+ * Colour palette: Gold & Periwinkle
+ *
+ * Main colours:
+ * Gold:       #ffdb64
+ * Periwinkle: #747bff
+ *
+ * Light mode uses darker gold for readable text.
+ * Dark mode uses the original bright gold.
+ */
+
+/* =========================================================
+   LIGHT MODE
+   ========================================================= */
+
+:root {
+  /* ---------------------------------------------------------
+     BRAND COLOURS
+     Main accent colours used by links, buttons and highlights.
+     --------------------------------------------------------- */
+
+  --vp-c-brand-1: #967000; /* Primary brand colour: readable gold */
+  --vp-c-brand-2: #747bff; /* Secondary brand colour: periwinkle */
+  --vp-c-brand-3: #5c63df; /* Strong brand colour: button backgrounds */
+  --vp-c-brand-soft: rgba(255, 219, 100, 0.20); /* Soft gold background for badges and highlights */
+
+  /* ---------------------------------------------------------
+     BACKGROUND COLOURS
+     --------------------------------------------------------- */
+
+  --vp-c-bg: #ffffff; /* Main page background */
+  --vp-c-bg-alt: #f8f8fc; /* Alternative background for sections */
+  --vp-c-bg-elv: #ffffff; /* Elevated surfaces: cards, dropdowns and popovers */
+  --vp-c-bg-soft: #f1f1f8; /* Soft background for subtle UI elements */
+
+  /* ---------------------------------------------------------
+     TEXT COLOURS
+     --------------------------------------------------------- */
+
+  --vp-c-text-1: #24243a; /* Primary text: headings and main content */
+  --vp-c-text-2: #55556e; /* Secondary text: descriptions and supporting content */
+  --vp-c-text-3: #85859a; /* Muted text: metadata and less important information */
+
+  /* ---------------------------------------------------------
+     BORDERS AND DIVIDERS
+     --------------------------------------------------------- */
+
+  --vp-c-divider: #e5e5ef; /* Dividers between sections */
+  --vp-c-border: #dedeea; /* Borders around cards and components */
+  --vp-c-gutter: #ededf5; /* Separation between major layout areas */
+
+  /* ---------------------------------------------------------
+     SEMANTIC COLOURS
+     Used for alerts, status messages and notifications.
+     --------------------------------------------------------- */
+
+  --vp-c-tip-1: #747bff; /* Tip accent colour */
+  --vp-c-tip-2: #6269ed; /* Tip hover/strong colour */
+  --vp-c-tip-3: #5057d6; /* Tip solid colour */
+  --vp-c-tip-soft: rgba(116, 123, 255, 0.10); /* Tip background */
+
+  --vp-c-warning-1: #a87900; /* Warning accent */
+  --vp-c-warning-2: #946a00; /* Warning hover/strong colour */
+  --vp-c-warning-3: #805b00; /* Warning solid colour */
+  --vp-c-warning-soft: rgba(255, 219, 100, 0.20); /* Warning background */
+
+  --vp-c-danger-1: #d04444; /* Error and danger accent */
+  --vp-c-danger-2: #bd3838; /* Error hover/strong colour */
+  --vp-c-danger-3: #a82d2d; /* Error solid colour */
+  --vp-c-danger-soft: rgba(208, 68, 68, 0.10); /* Error background */
+
+  /* ---------------------------------------------------------
+     NAVIGATION
+     --------------------------------------------------------- */
+
+  --vp-nav-bg-color: rgba(255, 255, 255, 0.90); /* Top navigation background */
+  --vp-nav-home-bg-color: rgba(255, 255, 255, 0.85); /* Navigation background on homepage */
+  --vp-nav-divider-color: var(--vp-c-divider); /* Bottom navigation border */
+  --vp-nav-screen-bg-color: var(--vp-c-bg); /* Mobile navigation menu background */
+
+  /* ---------------------------------------------------------
+     SIDEBAR
+     --------------------------------------------------------- */
+
+  --vp-sidebar-bg-color: #fafaff; /* Sidebar background */
+  --vp-sidebar-width: 272px; /* Sidebar width */
+
+  /* ---------------------------------------------------------
+     LOCAL NAVIGATION
+     Navigation bar shown above content on smaller screens.
+     --------------------------------------------------------- */
+
+  --vp-local-nav-bg-color: rgba(255, 255, 255, 0.90); /* Local navigation background */
+
+  /* ---------------------------------------------------------
+     CODE BLOCKS
+     --------------------------------------------------------- */
+
+  --vp-code-block-bg: #f5f5fb; /* Main code block background */
+  --vp-code-tab-bg: #ededf7; /* Code block tab background */
+
+  /* ---------------------------------------------------------
+     HOMEPAGE HERO
+     --------------------------------------------------------- */
+
+  --vp-home-hero-name-color: transparent; /* Makes hero name use the gradient */
+  --vp-home-hero-name-background: linear-gradient(
+    120deg,
+    #967000 0%,
+    #747bff 100%
+  ); /* Gradient applied to homepage hero name */
+
+  --vp-home-hero-image-background-image: linear-gradient(
+    -45deg,
+    rgba(255, 219, 100, 0.45) 50%,
+    rgba(116, 123, 255, 0.35) 50%
+  ); /* Decorative gradient behind hero image */
+
+  --vp-home-hero-image-filter: blur(56px); /* Softens the hero image background */
+
+  /* ---------------------------------------------------------
+     TYPOGRAPHY
+     --------------------------------------------------------- */
+
+  --vp-font-family-base: Inter, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif; /* Main website font */
+
+  --vp-font-family-mono: "JetBrains Mono", Consolas, monospace; /* Code font */
+}
+
+
+/* =========================================================
+   DARK MODE
+   ========================================================= */
+
+.dark {
+  /* ---------------------------------------------------------
+     BRAND COLOURS
+     Brighter colours improve contrast on dark backgrounds.
+     --------------------------------------------------------- */
+
+  --vp-c-brand-1: #ffdb64; /* Primary brand colour: original gold */
+  --vp-c-brand-2: #9297ff; /* Secondary brand colour: lighter periwinkle */
+  --vp-c-brand-3: #747bff; /* Strong brand colour: periwinkle */
+  --vp-c-brand-soft: rgba(255, 219, 100, 0.14); /* Soft gold background */
+
+  /* ---------------------------------------------------------
+     BACKGROUND COLOURS
+     --------------------------------------------------------- */
+
+  --vp-c-bg: #171721; /* Main page background */
+  --vp-c-bg-alt: #1d1d2a; /* Alternative section background */
+  --vp-c-bg-elv: #232333; /* Elevated surfaces: cards and dropdowns */
+  --vp-c-bg-soft: #28283a; /* Soft background for UI elements */
+
+  /* ---------------------------------------------------------
+     TEXT COLOURS
+     --------------------------------------------------------- */
+
+  --vp-c-text-1: #eeeeF6; /* Primary text */
+  --vp-c-text-2: #b7b7cc; /* Secondary text */
+  --vp-c-text-3: #85859e; /* Muted text */
+
+  /* ---------------------------------------------------------
+     BORDERS AND DIVIDERS
+     --------------------------------------------------------- */
+
+  --vp-c-divider: #343449; /* Section dividers */
+  --vp-c-border: #3a3a50; /* Component borders */
+  --vp-c-gutter: #20202e; /* Separation between layout areas */
+
+  /* ---------------------------------------------------------
+     SEMANTIC COLOURS
+     --------------------------------------------------------- */
+
+  --vp-c-tip-1: #9297ff; /* Tip accent */
+  --vp-c-tip-2: #a5a9ff; /* Tip hover/strong colour */
+  --vp-c-tip-3: #747bff; /* Tip solid colour */
+  --vp-c-tip-soft: rgba(116, 123, 255, 0.14); /* Tip background */
+
+  --vp-c-warning-1: #ffdb64; /* Warning accent */
+  --vp-c-warning-2: #f0c84f; /* Warning hover/strong colour */
+  --vp-c-warning-3: #dcb43c; /* Warning solid colour */
+  --vp-c-warning-soft: rgba(255, 219, 100, 0.12); /* Warning background */
+
+  --vp-c-danger-1: #f08080; /* Error and danger accent */
+  --vp-c-danger-2: #e66c6c; /* Error hover/strong colour */
+  --vp-c-danger-3: #d85858; /* Error solid colour */
+  --vp-c-danger-soft: rgba(240, 128, 128, 0.12); /* Error background */
+
+  /* ---------------------------------------------------------
+     NAVIGATION
+     --------------------------------------------------------- */
+
+  --vp-nav-bg-color: rgba(23, 23, 33, 0.90); /* Top navigation background */
+  --vp-nav-home-bg-color: rgba(23, 23, 33, 0.85); /* Homepage navigation background */
+  --vp-nav-divider-color: var(--vp-c-divider); /* Bottom navigation border */
+  --vp-nav-screen-bg-color: var(--vp-c-bg); /* Mobile navigation background */
+
+  /* ---------------------------------------------------------
+     SIDEBAR
+     --------------------------------------------------------- */
+
+  --vp-sidebar-bg-color: #1a1a27; /* Sidebar background */
+
+  /* ---------------------------------------------------------
+     LOCAL NAVIGATION
+     --------------------------------------------------------- */
+
+  --vp-local-nav-bg-color: rgba(23, 23, 33, 0.90); /* Local navigation background */
+
+  /* ---------------------------------------------------------
+     CODE BLOCKS
+     --------------------------------------------------------- */
+
+  --vp-code-block-bg: #202031; /* Main code block background */
+  --vp-code-tab-bg: #29293d; /* Code block tab background */
+
+  /* ---------------------------------------------------------
+     HOMEPAGE HERO
+     --------------------------------------------------------- */
+
+  --vp-home-hero-name-color: transparent; /* Gradient text instead of solid colour */
+  --vp-home-hero-name-background: linear-gradient(
+    120deg,
+    #ffdb64 0%,
+    #9297ff 100%
+  ); /* Gold-to-periwinkle hero gradient */
+
+  --vp-home-hero-image-background-image: linear-gradient(
+    -45deg,
+    rgba(255, 219, 100, 0.25) 50%,
+    rgba(116, 123, 255, 0.30) 50%
+  ); /* Decorative hero image background */
+
+  --vp-home-hero-image-filter: blur(64px); /* Soft hero image glow */
+}
