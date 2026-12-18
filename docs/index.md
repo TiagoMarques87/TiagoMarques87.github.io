@@ -6,7 +6,7 @@ hero:
   text: Site Reliability Engineer
   tagline: <em>"If you can see it here and you have the courage enough to speak it, it will happen" - CM</em>.
   image:
-    src: /images/profile.jpeg
+    src: /images/profile.png
     alt: "Profile image"
 
 features:
